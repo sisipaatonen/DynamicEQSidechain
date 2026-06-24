@@ -1,0 +1,10 @@
+# Build / generated output
+/build/
+
+# macOS
+.DS_Store
+
+# Local tooling / editor config
+.claude/
+.idea/
+.vscode/
